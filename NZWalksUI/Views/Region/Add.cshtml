@@ -1,0 +1,27 @@
+﻿@model NZWalksUI.Models.AddRegionViewModel
+@{
+}
+
+<h1>Add Region</h1>
+@* these properties comming need to add in the form   public string Code { get; set; }   // ✅ matches regionDomain.Code
+        public string Name { get; set; }   // ✅ matches regionDomain.Name
+        public string RegionImageUrl { get; set; }  // ✅ matches regionDomain.RegionImageUrl *@
+
+<form  method="post">
+    <div class="form-group">
+        <label for="Code">Code</label>
+        <input type="text" class="form-control" asp-for="Code"  required />
+    </div>
+    <div class="form-group  
+mt-3">
+        <label for="Name">Name</label>
+        <input type="text" class="form-control" asp-for="Name"  required />
+    </div>
+    <div class="form-group
+    mt-3">
+            <label for="RegionImageUrl">Region Image URL</label>
+        <input type="text" class="form-control" asp-for="RegionImageUrl" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-4">Add Region</button>
+</form>
+        

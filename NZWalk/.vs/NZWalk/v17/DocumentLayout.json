@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\aspDotNet\\NZwalk\\NZWalk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|d:\\aspdotnet\\nzwalk\\nzwalk\\repositories\\sqlwalkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|solutionrelative:repositories\\sqlwalkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|d:\\aspdotnet\\nzwalk\\nzwalk\\controllers\\walkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|solutionrelative:controllers\\walkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|d:\\aspdotnet\\nzwalk\\nzwalk\\models\\dto\\addwalkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{070BEF4F-5715-4543-8808-5EEFA6285862}|NZWalk.csproj|solutionrelative:models\\dto\\addwalkrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLWalkRepository.cs",
+              "DocumentMoniker": "D:\\aspDotNet\\NZwalk\\NZWalk\\Repositories\\SQLWalkRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\SQLWalkRepository.cs",
+              "ToolTip": "D:\\aspDotNet\\NZwalk\\NZWalk\\Repositories\\SQLWalkRepository.cs",
+              "RelativeToolTip": "Repositories\\SQLWalkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:56:20.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddWalkRequestDto.cs",
+              "DocumentMoniker": "D:\\aspDotNet\\NZwalk\\NZWalk\\Models\\DTO\\AddWalkRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\AddWalkRequestDto.cs",
+              "ToolTip": "D:\\aspDotNet\\NZwalk\\NZWalk\\Models\\DTO\\AddWalkRequestDto.cs",
+              "RelativeToolTip": "Models\\DTO\\AddWalkRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:55:16.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WalksController.cs",
+              "DocumentMoniker": "D:\\aspDotNet\\NZwalk\\NZWalk\\Controllers\\WalksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WalksController.cs",
+              "ToolTip": "D:\\aspDotNet\\NZwalk\\NZWalk\\Controllers\\WalksController.cs",
+              "RelativeToolTip": "Controllers\\WalksController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:53:20.971Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2025-11-20T21:32:59.8212054Z||;True|2025-11-21T02:04:23.1496318+05:00||;True|2025-11-21T01:56:21.1741086+05:00||;True|2025-11-21T01:53:30.7129908+05:00||;True|2025-11-21T01:42:23.3569350+05:00||;True|2025-11-21T01:39:14.9572074+05:00||;True|2025-11-21T01:31:40.2036194+05:00||;True|2025-11-21T01:25:33.6659452+05:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="NZWalksAuthConnectionString">
+      <Value>Server=tcp:sqlserver-nzwalks-eastus-dev-00.database.windows.net%3bAuthentication=Active Directory Default%3bDatabase=sqldb-nzwalks%3b</Value>
+    </DestinationConnectionStrings>
+    <DestinationConnectionStrings Include="NZWalksConnectionString">
+      <Value>Server=tcp:sqlserver-nzwalks-eastus-dev-00.database.windows.net%3bAuthentication=Active Directory Default%3bDatabase=sqldb-nzwalks%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

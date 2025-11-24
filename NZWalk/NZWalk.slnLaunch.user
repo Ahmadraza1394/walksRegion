@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NZWalk.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NZWalksUI\\NZWalksUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

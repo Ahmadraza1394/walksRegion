@@ -1,0 +1,34 @@
+﻿@model NZWalksUI.Models.DTO.RegionDto;
+@{
+}
+
+<h1>Edit Region</h1>
+
+@if(Model is not null)
+{
+    <form method="post">
+
+
+        <div class="form-group">
+            <label for="Code">Id</label>
+            <input type="text" class="form-control" asp-for="Id" readonly />
+        </div>
+
+        <div class="form-group">
+            <label for="Code">Code</label>
+            <input type="text" class="form-control" asp-for="Code"  />
+        </div>
+        <div class="form-group
+    mt-3">
+            <label for="Name">Name</label>
+            <input type="text" class="form-control" asp-for="Name"  />
+        </div>
+        <div class="form-group
+        mt-3">
+            <label for="RegionImageUrl">Region Image URL</label>
+            <input type="text" class="form-control" asp-for="RegionImageUrl" />
+        </div>
+        <button type="submit" class="btn btn-primary mt-4">Save Region</button>
+    </form>
+
+}
